@@ -1,0 +1,139 @@
+"","relic_name","place_where_survives","place_where_survives_geometry","place_where_survives_pleiades","place_where_survives_in"
+"1","🏺 the Bones of Hector","🌍 Troy (Troad)","{""type"": ""Point"", ""coordinates"": [26.238458622673, 39.957432784414]}",550595,NA
+"2","🏺 the Bones of Hector","🏛️ the Tomb of Hector (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"3","🏺 the Statue of Artemis Laphria","🌍 Calydon (Aitolia)","{""type"": ""Point"", ""coordinates"": [21.5331825, 38.372926]}",540699,NA
+"4","🏺 the Wooden Statue (Daidalian, Messenian)","🌍 the Sanctuary of Hermes (Arcadia/Messenia)",NA,NA,NA
+"5","🏺 the Wooden Statue of Artemis (Taurian)","🌍 the Sanctuary of Artemis Brauronia (Brauron)","{""type"": ""Point"", ""coordinates"": [23.993745937794, 37.926230828351]}",579879,"🌍 Brauron (Attica)"
+"6","🏺 the Wooden Statue of Artemis (Taurian)","🌍 Susa (Asia Minor)","{""type"": ""Point"", ""coordinates"": [48.253728499999994, 32.1887935]}",912936,NA
+"7","🏺 the Wooden Statue of Artemis (Taurian)","🌍 Laodiceia (the Levant)","{""type"": ""Point"", ""coordinates"": [35.7766297, 35.51892275]}",668290,NA
+"8","🏺 the Bones of Orestes","🌍 Tegea (Arcadia)","{""type"": ""Point"", ""coordinates"": [22.420672, 37.455301]}",570707,NA
+"9","🏺 the Bones of Orestes","🏛️ the Tomb of Orestes (Sparta)",NA,NA,"🌍 the Agora of Sparta"
+"10","🏺 the Tusks of the Calydonian Boar","🌍 the Sanctuary of Athena Alea (Tegea)",NA,NA,"🌍 Tegea (Arcadia)"
+"11","🏺 the Bones of Theseus","🌍 Scyros (island)","{""type"": ""Point"", ""coordinates"": [24.565356000000005, 38.902984]}",541108,NA
+"12","🏺 the Bones of Theseus","🏛️ the Tomb of Theseus (Athens)",NA,NA,"🌍 Athens (Attica)"
+"13","🏺 the Bones of Orpheus","🌍 Larisa (Thessaly)","{""type"": ""Point"", ""coordinates"": [22.42097025, 39.634851]}",540905,NA
+"14","🏺 the Bones of Orpheus","🏛️ the Tomb of Orpheus (Mt Pieria)",NA,NA,"🌍 Mount Pieria (N. Greece)"
+"15","🏺 the Bones of Orpheus","🏛️ the Tomb of Orpheus (Mt Olympos)",NA,NA,"🌍 Leibethra (Macedonia)"
+"16","🏺 the Statue of Hera Argolis","🌍 the Sanctuary of Argive Hera (Argolid)","{""type"": ""Point"", ""coordinates"": [22.77551225, 37.6925313]}",570289,NA
+"17","🏺 the Statue of Hera Argolis","🌍 Tiryns (Argolid)","{""type"": ""Point"", ""coordinates"": [22.799827682339, 37.599320150088]}",570740,NA
+"18","🏺 the Tusks of the Calydonian Boar","🌍 Rome (Italy)","{""type"": ""Point"", ""coordinates"": [12.486137, 41.891775]}",423025,NA
+"19","🏺 the Statue of Artemis Laphria","🌍 Patrai (Achaia)","{""type"": ""Point"", ""coordinates"": [21.735631, 38.247847]}",570567,NA
+"20","🏺 the Spear of Meleagros","🌍 the Agora of Sicyon",NA,NA,"🌍 Sicyon (Argolid)"
+"22","🏺 the Double Flute of Athena","🌍 the Agora of Sicyon",NA,NA,"🌍 Sicyon (Argolid)"
+"24","🏺 the Wooden Statue (Daidalian, Sicilian)","🌍 Omphace (Sicily)","{""type"": ""Point"", ""coordinates"": [14.182945000000002, 37.189779]}",462399,"🌍 Sicily (island)"
+"25","🏺 the Wooden Statue (Daidalian, Sicilian)","🌍 Gela (Sicily)","{""type"": ""Point"", ""coordinates"": [14.258470500000001, 37.0630925]}",462214,"🌍 Sicily (island)"
+"26","🏺 the Bones of Linos","🌍 Thebes (Boiotia)","{""type"": ""Point"", ""coordinates"": [23.317577, 38.319156]}",541138,NA
+"27","🏺 the Bones of Linos","🌍 Macedonia (N. Greece)","{""type"": ""Point"", ""coordinates"": [21.75, 41.25]}",491656,NA
+"28","🏺 the Statue of Athena Onca","🌍 the Sanctuary of Athena Onca (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"29","🏺 the Bronze Bowl of Telephos","🏛️ the Temple of Apollo (Patara)",NA,NA,"🌍 Patara (Lycia)"
+"30","🏺 the Necklace of Harmonia","🌍 the Sanctuary of Adonis and Aphrodite (Amathous)",NA,NA,"🌍 Amathous (Cyprus)"
+"31","🏺 the Wooden Statue of Dionysos Saotes","🌍 the Sacred Grove near Mount Potinos (Argolid)",NA,69536363,NA
+"32","🏺 the Statue of Thetis","🌍 the Sanctuary of Aphrodite Migonitis (Laconia)",NA,573377,NA
+"33","🏺 the Statues of the Praxidikai","🌍 the Sanctuary of Aphrodite Migonitis (Laconia)",NA,573377,NA
+"34","🏺 the Cult Statue of Ares Theritas","🌍 the Sanctuary of Ares Theritas (Laconia)",NA,NA,NA
+"35","🏺 the Chest of Dardanos","🌍 Patrai (Achaia)","{""type"": ""Point"", ""coordinates"": [21.735631, 38.247847]}",570567,NA
+"37","🏺 the Scepter of Agamemnon","🌍 Panopeus (Phocis)","{""type"": ""Point"", ""coordinates"": [22.794320600219, 38.495291150315]}",541008,NA
+"38","🏺 the Scepter of Agamemnon","🌍 Chaironeia (Boiotia)","{""type"": ""Point"", ""coordinates"": [22.8414259, 38.49396775]}",540701,NA
+"39","🏺 the Log of Dionysos Cadmos","🏛️ the Chamber of Semele (Thebes)",NA,NA,"🏛️ the House of Cadmos (Thebes)"
+"41","🏺 the Necklace of Harmonia","🌍 Delphi (Phocis)","{""type"": ""Point"", ""coordinates"": [22.501169, 38.482289]}",540726,NA
+"42","🏺 the Wooden Statue of Aphrodite (Daidalian)","🏛️ the Temple of Apollo (Delos)","{""type"": ""Point"", ""coordinates"": [25.268867999999998, 37.3993075]}",599506,"🌍 Delos (island)"
+"43","🏺 the Wooden Statue of Athena (Daidalian)","🌍 Knossos (Crete)","{""type"": ""Point"", ""coordinates"": [25.163105999999996, 35.297847]}",589872,"🌍 Crete (island)"
+"44","🏺 the Statue of Trophonios (Daidalian)","🌍 the Oracle of Trophonios (Lebadeia)",NA,NA,"🌍 Lebadeia (Boiotia)"
+"45","🏺 the Wooden Statue of Britomartis (Daidalian)","🌍 Olous (Crete)","{""type"": ""Point"", ""coordinates"": [25.738816, 35.257679]}",589959,"🌍 Crete (island)"
+"46","🏺 the Wooden Statue of Heracles (Daidalian, Theban)","🌍 the Sanctuary of Heracles (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"47","🏺 the Statue of Artemis Limnatis","🌍 Patrai (Achaia)","{""type"": ""Point"", ""coordinates"": [21.735631, 38.247847]}",570567,NA
+"48","🏺 the Statue of Artemis Limnatis","🌍 Mesatis (Achaia)",NA,573370,NA
+"49","🏺 the Raft of Heracles","🌍 Erythrai (Asia Minor)","{""type"": ""Point"", ""coordinates"": [26.47994, 38.382361]}",550535,NA
+"50","🏺 the Wooden Statue of Athena","🌍 Daulia (Phocis)","{""type"": ""Point"", ""coordinates"": [22.728857736845, 38.507496880142]}",540723,NA
+"51","🏺 the Shoulder of Pelops","🌍 Delphi (Phocis)","{""type"": ""Point"", ""coordinates"": [22.501169, 38.482289]}",540726,NA
+"52","🏺 the Shoulder of Pelops","🌍 Elis (city)","{""type"": ""Point"", ""coordinates"": [21.375091, 37.891781]}",570220,NA
+"53","🏺 the Shoulder of Pelops","🌍 Eretria (Euboia)","{""type"": ""Point"", ""coordinates"": [23.7918065, 38.399266]}",579925,"🌍 Euboia (island)"
+"54","🏺 the Shoulder of Pelops","🌍 the Oracle of Apollo (Delphi)",NA,NA,"🌍 Delphi (Phocis)"
+"55","🏺 the Bones of Orontes","🌍 River Orontes (Syria)","{""type"": ""Point"", ""coordinates"": [36.47813407888, 35.378375749661]}",658560,NA
+"56","🏺 the Statue of Wounded Athena","🌍 Teuthis (Arcadia)","{""type"": ""Point"", ""coordinates"": [22.041285, 37.597441]}",570713,NA
+"57","🏺 the Wooden Statue of Herceian Zeus (Trojan)","🌍 Larisa (Argos)",NA,NA,"🌍 Argos (city)"
+"58","🏺 the Palladion (statue)","🌍 Argos (city)","{""type"": ""Point"", ""coordinates"": [22.719464, 37.631561]}",570106,NA
+"59","🏺 the Statue of Apollo Lycios","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"61","🏺 the Bones of Hyllos","🌍 Temenouthyrai (Asia Minor)","{""type"": ""Point"", ""coordinates"": [29.410452500000005, 38.6794575]}",609549,NA
+"62","🏺 the Bones of Geryon","🌍 Temenouthyrai (Asia Minor)","{""type"": ""Point"", ""coordinates"": [29.410452500000005, 38.6794575]}",609549,NA
+"63","🏺 the Statue of Horse Poseidon","🌍 Pheneos (Arcadia)","{""type"": ""Point"", ""coordinates"": [22.295238, 37.919454]}",570595,NA
+"65","🏺 the Statue of Asclepios","🌍 the Sanctuary of Asclepios (Titane)",NA,NA,"🌍 Titane (Argolid)"
+"66","🏺 the Chariot of Pelops","🌍 Celeai (Argolid)",NA,573280,NA
+"67","🏺 the Statue of Dionysos Lysios","🌍 the Sanctuary of Dionysos (Sicyon)",NA,NA,"🌍 the Citadel of Sicyon"
+"68","🏺 the Statue of a Lion","🌍 the Sanctuary of Artemis Eucleia (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"69","🏺 the Statue of Dionysos","🌍 the Sanctuary of Dionysos (Sicyon)",NA,NA,"🌍 the Citadel of Sicyon"
+"70","🏺 the Wooden Statues of Aphrodite","🌍 the Citadel of Thebes (Boiotia)",NA,NA,"🌍 Thebes (Boiotia)"
+"71","🏺 the Bones of Arcas","🏛️ the Tomb of Arcas (Mantineia)",NA,NA,"🌍 Mantineia (Arcadia)"
+"72","🏺 the Bones of Arcas","🌍 Mainalos (Arcadia)","{""type"": ""Point"", ""coordinates"": [22.265891, 37.549491]}",570451,NA
+"73","🏺 the Bones of Arcas","🌍 the Oracle of Apollo (Delphi)",NA,NA,"🌍 Delphi (Phocis)"
+"74","🏺 the Robe of Laodice","🌍 the Sanctuary of Athena Alea (Tegea)",NA,NA,"🌍 Tegea (Arcadia)"
+"75","🏺 the Wooden Statue of Aphrodite Hoplismene","🌍 Sparta (Laconia)","{""type"": ""Point"", ""coordinates"": [22.4272985, 37.077905]}",570685,NA
+"77","🏺 the Wooden Statue of Artemis (Taurian)","🌍 the Sanctuary of Artemis Anaiitis (Lydia)","{""type"": ""Point"", ""coordinates"": [28.563504, 38.495984]}",550456,NA
+"78","🏺 the Wooden Statue of Artemis (Taurian)","🌍 Cappadocia (Pontos)","{""type"": ""Point"", ""coordinates"": [35.75, 39.25]}",628949,NA
+"79","🏺 the Wooden Statue of Artemis (Taurian)","🌍 Laconia","{""type"": ""Point"", ""coordinates"": [22.4601869, 37.075742175]}",570406,NA
+"80","🏺 the Wooden Statue of Artemis (Taurian)","🌍 the Sanctuary of Artemis Orthia (Sparta)",NA,NA,"🌍 Sparta (Laconia)"
+"81","🏺 the Eggs of Leda","🌍 the Sanctuary of Hilaeira and Phoibe (Sparta)",NA,NA,"🌍 Sparta (Laconia)"
+"82","🏺 the Statue of Aidos","🌍 Sparta (Laconia)","{""type"": ""Point"", ""coordinates"": [22.4272985, 37.077905]}",570685,NA
+"85","🏺 the Bones of Telamonian Aias","🏛️ the Tomb of Telamonian Aias (Troad)",NA,NA,NA
+"86","🏺 the Body of a Triton (Roman)","🌍 Rome (Italy)","{""type"": ""Point"", ""coordinates"": [12.486137, 41.891775]}",423025,NA
+"87","🏺 the Stone of Cronos","🌍 Delphi (Phocis)","{""type"": ""Point"", ""coordinates"": [22.501169, 38.482289]}",540726,NA
+"88","🏺 the Bones of Orestes","🏛️ the Tomb of Orestes (Tegea)",NA,NA,NA
+"89","🏺 the Bones of Arcas","🌍 Triodoi (Arcadia)",NA,573570,NA
+"90","🏺 the Bones of Hopladamos","🌍 Megalopolis (Arcadia)","{""type"": ""Point"", ""coordinates"": [22.1273485, 37.4124175]}",570467,NA
+"92","🏺 the Cult Statue of Hippolytos","🏛️ the Temple of Hippolytos (Troizen)",NA,NA,"🌍 Troizen (Argolid)"
+"93","🏺 the Cult Statue of Samian Hera","🌍 the Sanctuary of Hera (Samos)","{""type"": ""Point"", ""coordinates"": [26.885889352396, 37.671923788148]}",599641,"🌍 Samos (island)"
+"94","🏺 the Bones of Pelops","🌍 the Sanctuary of Artemis Cordax (Elis)",NA,NA,NA
+"95","🏺 the Toy Couch of Hippodameia","🏛️ the Temple of Hera (Olympia)","{""type"": ""Point"", ""coordinates"": [21.6297667, 37.638872575]}",584889481,"🌍 the Sanctuary of Zeus (Olympia)"
+"96","🏺 the Bones of Tisamenos","🌍 Sparta (Laconia)","{""type"": ""Point"", ""coordinates"": [22.4272985, 37.077905]}",570685,NA
+"97","🏺 the Bones of Tisamenos","🌍 Helice (Achaia)","{""type"": ""Point"", ""coordinates"": [22.144303, 38.220538]}",570281,NA
+"98","🏺 the Statue of Aphrodite","🌍 Temnos (Lydia)","{""type"": ""Point"", ""coordinates"": [27.196998, 38.671912]}",550908,NA
+"99","🏺 the Bones of Hippodameia","🏛️ the Tomb of Hippodameia (Olympia)",NA,NA,"🌍 the Sanctuary of Zeus (Olympia)"
+"100","🏺 the Bones of Hippodameia","🌍 Mideia (Argolid)","{""type"": ""Point"", ""coordinates"": [22.841231, 37.649766]}",570485,NA
+"101","🏺 the Sword of Pelops","🏛️ the Sicyonian Treasury (Olympia)",NA,NA,"🌍 Olympia (Elis)"
+"102","🏺 the Horn of Amaltheia","🏛️ the Sicyonian Treasury (Olympia)",NA,NA,"🌍 Olympia (Elis)"
+"103","🏺 the Ceramic Urn of Ariadne","🏛️ the Temple of Cretan Dionysos (Argos)",NA,NA,"🌍 Argos (city)"
+"104","🏺 the Wooden Statue of Dionysos","🏛️ the Temple of Dionysos (Argos)",NA,NA,"🌍 Argos (city)"
+"105","🏺 the Fire of Phoroneus (Argos)","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"106","🏺 the Tree of Pentheus","🌍 Corinth (Argolid)","{""type"": ""Point"", ""coordinates"": [22.880841392507, 37.906329164397]}",570182,NA
+"107","🏺 the Bones of Actaion","🌍 the Oracle of Apollo (Delphi)",NA,NA,"🌍 Delphi (Phocis)"
+"108","🏺 the Bones of Actaion","🏛️ the Tomb of Actaion (Orchomenos)",NA,NA,"🌍 Orchomenos (Boiotia)"
+"109","🏺 the Statue of the Head of Medousa (Argive)","🌍 Argos (city)","{""type"": ""Point"", ""coordinates"": [22.719464, 37.631561]}",570106,NA
+"110","🏺 the Pillars of Danaos (Argos)","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"111","🏺 the Relief Sculpture of Artemis","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"112","🏺 the Wooden Statue of Artemis (Argive)","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"113","🏺 the Wooden Statue of Zeus (Argive)","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"114","🏺 the Wooden Statue of Aphrodite","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"115","🏺 the Wooden Statue of Hermes","🌍 the Sanctuary of Apollo Lycios (Argos)",NA,NA,"🌍 Argos (city)"
+"116","🏺 the Shield of Euphorbos","🌍 the Sanctuary of Argive Hera (Argolid)","{""type"": ""Point"", ""coordinates"": [22.77551225, 37.6925313]}",570289,NA
+"117","🏺 the Bone of a Sea Monster","🌍 the Sanctuary of Asclepios (Sicyon)",NA,NA,"🌍 Sicyon (Argolid)"
+"118","🏺 the Wooden Statue of Ares","🌍 the Sanctuary of Ares and Aphrodite (Argolid)",NA,NA,NA
+"119","🏺 the Wooden Statue of Aphrodite","🌍 the Sanctuary of Ares and Aphrodite (Argolid)",NA,NA,NA
+"120","🏺 the Wooden Statue of Heracles (Daidalian, Corinthian)","🌍 Corinth (Argolid)","{""type"": ""Point"", ""coordinates"": [22.880841392507, 37.906329164397]}",570182,NA
+"121","🏺 the Robe of Harmonia","🌍 the Sanctuary of Doto (Gabala)",NA,NA,"🌍 Gabala (Syria)"
+"122","🏺 the Folding Chair (Daidalian)","🏛️ the Temple of Athena Polias (Athens)",NA,NA,"🌍 the Acropolis of Athens"
+"123","🏺 the Wooden Statue of Hermes","🏛️ the Temple of Athena Polias (Athens)",NA,NA,"🌍 the Acropolis of Athens"
+"124","🏺 the Statue of Seated Athena","🌍 the Acropolis of Athens","{""type"": ""Point"", ""coordinates"": [23.726166, 37.971421]}",638356144,"🌍 Athens (Attica)"
+"125","🏺 the Sophronistera Stone","🌍 the Sanctuary of Heracles (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"126","🏺 the Hair of Medousa","🌍 the Sanctuary of Athena Poliatis (Tegea)",NA,NA,"🌍 Tegea (Arcadia)"
+"127","🏺 the Skin of the Calydonian Boar","🌍 the Sanctuary of Athena Alea (Tegea)",NA,NA,"🌍 Tegea (Arcadia)"
+"128","🏺 the Tusks of the Erymanthian Boar","🌍 Cumae (Campania)","{""type"": ""Point"", ""coordinates"": [14.056281533332998, 40.8476741]}",432808,NA
+"129","🏺 the Statue of Dionysos Dasyllios","🌍 the Sanctuary of Dionysos (Megara)",NA,NA,"🌍 Megara (Argolid)"
+"130","🏺 the Wooden Statue of Dionysos Patroos","🌍 the Sanctuary of Dionysos (Megara)",NA,NA,"🌍 Megara (Argolid)"
+"131","🏺 the Statue of Athena Aiantis","🌍 the Citadel of Alcathoos (Megara)",NA,NA,"🌍 Megara (Argolid)"
+"132","🏺 the Statue of Athena Aiantis","🏛️ the Temple of Athena Aiantis (Megara)",NA,NA,"🌍 the Citadel of Alcathoos (Megara)"
+"133","🏺 the Bones of Asterios","🌍 the Island of Asterios (Aegean)",NA,NA,NA
+"135","🏺 the Stone Statues of Athena Girder","🌍 Thebes (Boiotia)","{""type"": ""Point"", ""coordinates"": [23.317577, 38.319156]}",541138,NA
+"136","🏺 the Bones of Oedipus","🌍 Thebes (Boiotia)","{""type"": ""Point"", ""coordinates"": [23.317577, 38.319156]}",541138,NA
+"137","🏺 the Bones of Oedipus","🏛️ the Tomb of Oedipus (Athens)",NA,NA,"🌍 the Sanctuary of the Semnai (Athens)"
+"138","🏺 the Tripod of Amphitryon","🌍 the Sanctuary of Ismenian Apollo (Thebes)",NA,NA,"🌍 Thebes (Boiotia)"
+"139","🏺 the Statue of Apollo Amazonios","🌍 Pyrrhichos (Laconia)","{""type"": ""Point"", ""coordinates"": [22.432959, 36.659054]}",570642,NA
+"141","🏺 the Statue of Artemis Astrateia","🌍 Pyrrhichos (Laconia)","{""type"": ""Point"", ""coordinates"": [22.432959, 36.659054]}",570642,NA
+"143","🏺 the Statue of Athena Celeuthea","🏛️ Aphetaid Road (Sparta)",NA,NA,"🌍 Sparta (Laconia)"
+"144","🏺 the Statue of Athena Anemotis","🌍 Mothone (Messenia)","{""type"": ""Point"", ""coordinates"": [21.705878, 36.81618]}",570483,NA
+"145","🏺 the Statue of Apollo Argeotas","🌍 the Sanctuary of Apollo Corynthos (Messenia)","{""type"": ""Point"", ""coordinates"": [21.909984, 36.857944]}",570096,NA
+"146","🏺 the Statues of Eileithyia","🏛️ the Temple of Eileithyia (Athens)",NA,NA,"🌍 Athens (Attica)"
+"147","🏺 the Statue of Eileithyia","🏛️ the Temple of Eileithyia (Athens)",NA,NA,"🌍 Athens (Attica)"
+"148","🏺 the Sword of Memnon","🏛️ the Temple of Asclepios (Nicomedia)",NA,NA,"🌍 Nicomedia (Asia Minor)"
+"149","🏺 the Ash Spear of Achilles","🌍 the Sanctuary of Athena (Phaselis)",NA,NA,"🌍 Phaselis (Lycia)"
+"150","🏺 the Statue of Orpheus","🌍 the Sanctuary of Eleusinian Demeter (Laconia)",NA,NA,NA
+"151","🏺 the Anchor of Midas","🌍 Ancyra (Phrygia)","{""type"": ""Point"", ""coordinates"": [28.855085500000005, 39.1558245]}",609305,NA
